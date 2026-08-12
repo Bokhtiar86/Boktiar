@@ -1,0 +1,6 @@
+{
+  "name": "Broadcast List",
+  "description": "Bulk broadcast text, audio, and video messages to custom recipient phone lists",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
